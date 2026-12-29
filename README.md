@@ -11,7 +11,7 @@
 <br>
 <p align="center">
 Full Stack Developer focused on building modern, scalable web applications.
-Currently specializing in <strong>Next.js</strong> and <strong>NestJS</strong>. Passionate about software architecture, clean code and creating digital products.
+Currently specializing in <strong>Java</strong> and <strong>Spring Boot</strong>. Passionate about software architecture, clean code and creating digital products.
 Computer Systems Analysis and Development student at the Federal University of Paraná (UFPR), 
 </p>
 
